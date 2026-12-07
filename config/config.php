@@ -34,13 +34,13 @@ $projects = [
   'tags'=>['LangChain','RAG','LangGraph','LiveKit'],'view'=>'https://sweet-slategray-hyena-67.hostingersite.com/','github'=>'https://github.com/SyedArhumHussain/Voice-Agent'],
 ];
 $skills = [
- 'Programming Languages'=>['Python','Go','JavaScript','SQL'],
- 'AI & Agentic Frameworks'=>['LangChain','LangGraph','LangSmith','LiveKit','Hybrid RAG'],
- 'AI Models & Speech APIs'=>['OpenAI Models & Embeddings','Anthropic Claude','Cartesia','AssemblyAI'],
- 'Backend & Real-Time Systems'=>['FastAPI','Flask','Django','WebSockets','WebRTC','Node.js','Express.js'],
- 'Vector & Relational Databases'=>['FAISS','Pinecone','PostgreSQL','Elasticsearch'],
- 'Dashboards & Frontend'=>['React.js','Streamlit','Tailwind CSS','Kibana'],
- 'DevOps & Cloud Deployment'=>['Docker','Kubernetes','Azure AI Foundry','Google Cloud Platform (GCP)'],
+ 'Languages'=>['Python','Go','JavaScript','SQL'],
+ 'AI & Agentic Frameworks'=>['LangChain','LangGraph','LangSmith','RAG','Hybrid RAG','GraphRAG'],
+ 'AI Models & Speech'=>['LLMs','Embeddings','Whisper','LiveKit','Hugging Face'],
+ 'Backend & Real-Time'=>['FastAPI','Pydantic','Flask','Node.js','Express.js','WebSockets','WebRTC'],
+ 'Databases'=>['FAISS','Pinecone','Qdrant','PostgreSQL','Elasticsearch'],
+ 'Frontend & Dashboards'=>['React.js','Streamlit','Tailwind CSS','Kibana'],
+ 'DevOps & Cloud'=>['Docker','Kubernetes','Azure AI Foundry','AWS (EC2, S3, Lambda, Bedrock, Textract)'],
 ];
 $experience = [
  ['org'=>'Arc Inventador','role'=>'AI/ML Engineer','when'=>'October 2025 – July 2026',
